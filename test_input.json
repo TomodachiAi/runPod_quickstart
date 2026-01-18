@@ -1,5 +1,8 @@
 {
     "input": {
-        "prompt": "Hey there!"
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant.<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+        "max_tokens": 256,
+        "temperature": 0.7,
+        "stop": ["<|im_end|>"]
     }
 }

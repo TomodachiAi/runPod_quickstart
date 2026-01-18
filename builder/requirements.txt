@@ -1,0 +1,6 @@
+# builder/requirements.txt
+runpod~=1.7.6
+vllm>=0.6.0
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.27.0
